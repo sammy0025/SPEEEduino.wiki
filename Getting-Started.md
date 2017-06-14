@@ -25,4 +25,4 @@
     > File > Examples > 01.Basics > Blink
 
 
-before connecting the CP2102 to the SPEEEduino and uploading the code.
+    before connecting the CP2102 to the SPEEEduino and uploading the code.
