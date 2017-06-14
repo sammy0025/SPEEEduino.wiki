@@ -21,3 +21,6 @@
 
         > Tools > Board : Arduino/Genuino Uno > Select Port > Burn Bootloader 
     3. The bootloader would take some time to burn, so relax for a bit :)
+* To test that it works, go to:
+    > File > Examples > 01.Basics > Blink
+before connecting the CP2102 to the SPEEEduino and uploading the code.
