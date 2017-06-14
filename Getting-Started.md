@@ -26,3 +26,5 @@
 
 
     before connecting the CP2102 to the SPEEEduino and uploading the code.
+
+Does it work? If it does, give yourself a pat on the back, and maybe ~~crack open a cold one~~. Cheers and have fun! :) 
