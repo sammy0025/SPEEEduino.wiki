@@ -1,4 +1,5 @@
 **THANK YOU** for using SPEEEduino.
+
 ## Setup
 ### Things you need:
 
@@ -10,11 +11,28 @@
         * Some **Female - Female** Jumper Wires to connect from CP2102 to the board.
     * ESP-01 WIFI Chip
 
+### Steps: 
+
+1. Download the [Arduino IDE](https://www.arduino.cc/en/Main/Software) if you haven't.
+2. Connect your USB-TTL converter to your SPEEEduino with pins matching the following table:
+    * DTR to DTR
+    * TX to RX
+    * RX to TX
+    * 5V to VCC
+    * GND to GND
+3. Plug your USB-TTL converter into your computer and select the correct COM port on the Tools menu. There should only be 1 COM port visible if you have not plugged in any other serial devices.
+4. Select "Arduino Uno" from Tools > Boards, as the SPEEEduino is based off the Arduino Uno.
+5. Go to File > Examples > 01.Basics > Blink and click it. Press the Upload button to upload the simplest "Blink" program to the SPEEEduino, which simply blinks a LED on the board.
+
+That's it! You're done with uploading your very first program onto an SPEEEduino board!
+
 ### Burning Bootloader to SPEEEDuino
+
+**Note: This is for advanced users only**
 
 * **REMEMBER NOT TO** insert ESP-01 into the board first. 
 * Launch Arduino IDE, and follow these steps: 
-    1. INSERT PICTURE OF CONNECTION HERE. Connect the circuit as show in the picture below.
+    1. INSERT PICTURE OF CONNECTION HERE. Connect the circuit as shown in the picture below.
     2. Connect the Arduino Uno to your computer, then go to:
         > File > Examples > ArduinoISP 
 
