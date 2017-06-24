@@ -31,17 +31,17 @@ Use the following table to wire your SPEEEduino up correctly. In this page, we a
 
 #### 3. Plug your USB-TTL converter into your computer and select the correct COM port on the Tools menu
 
-<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Serial_Port_Select.png" width=85% alt="CP2102 USB-TTL converter attached to SPEEEduino" /></p>
+<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Serial_Port_Select.png" width=85% alt="Selecting serial port" /></p>
 
 There should only be 1 COM port visible if you have not plugged in any other serial devices. The picture depicted is for macOS users.
 
 #### 4. Select "Arduino Uno" from Tools > Boards, as the SPEEEduino is based off the Arduino Uno.
 
-<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Board_Select.png" width=85% alt="CP2102 USB-TTL converter attached to SPEEEduino" /></p>
+<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Board_Select.png" width=85% alt="Selecting board type" /></p>
 
 #### 5. Go to File > Examples > 01.Basics > Blink and click it. Press the Upload button to upload the simplest "Blink" program to the SPEEEduino, which simply blinks a LED on the board.
 
-<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Blink_Select.png" width=85% alt="CP2102 USB-TTL converter attached to SPEEEduino" /></p>
+<p align="center"><img src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/Blink_Select.png" width=85% alt="Selecting Blink program" /></p>
 
 That's it! You're done with uploading your very first program onto an SPEEEduino board!
 
