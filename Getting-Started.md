@@ -51,12 +51,18 @@ That's it! You're done with uploading your very first program onto an SPEEEduino
 
 * **REMEMBER NOT TO** insert ESP-01 into the board first. 
 * Launch Arduino IDE, and follow these steps: 
-    1. INSERT PICTURE OF CONNECTION HERE. Connect the circuit as shown in the picture below.
+    1. Connect the circuit as shown in the picture below.
+
+    <p align="center"><img 
+    src="https://github.com/sammy0025/SPEEEduino/raw/master/Image%20Assets/Documentation/CP2102_Connected.jpg" 
+    width=85% alt="CP2102 USB-TTL converter attached to SPEEEduino" /></p>
+
+
     2. Connect the Arduino Uno to your computer, then go to:
-        > File > Examples > ArduinoISP 
+       > File > Examples > ArduinoISP 
 
 
-        > Tools > Board : Arduino/Genuino Uno > Select Port > Burn Bootloader 
+       > Tools > Board : Arduino/Genuino Uno > Select Port > Burn Bootloader 
     3. The bootloader would take some time to burn, so relax for a bit :)
 * To test that it works, go to:
     > File > Examples > 01.Basics > Blink
